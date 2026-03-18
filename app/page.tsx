@@ -8,11 +8,14 @@ export default function Page() {
     <main className="relative min-h-screen flex flex-col px-6 py-12 sm:py-16">
       <P5BackgroundClient />
 
+      {/* Overlay to improve content readability over the animated background */}
+      <div className="fixed inset-0 z-[1]" style={{ background: "rgba(0,0,0,0.65)" }} />
+
       <div className="relative z-10 flex flex-col items-center gap-8 w-full max-w-sm mx-auto flex-1 justify-center">
         {/* Identity header */}
         <div className="flex flex-col items-center gap-3">
           <p className="text-xs tracking-widest uppercase" style={{ color: "var(--muted)" }}>
-            <span style={{ color: "var(--green)" }}>~/</span>txusillo
+            <span style={{ color: "var(--green)" }}>~/</span>txusillo/links
           </p>
 
           <div
@@ -36,7 +39,10 @@ export default function Page() {
             txusillo
           </h1>
 
-          <p className="text-xs uppercase tracking-widest" style={{ color: "var(--green)" }}>
+          <p
+            className="text-xs uppercase tracking-widest px-3 py-1 rounded-sm"
+            style={{ color: "#111111", background: "#ffffff" }}
+          >
             engineer · artist · creator
           </p>
         </div>
@@ -50,9 +56,12 @@ export default function Page() {
       </div>
 
       {/* Footer — always at the bottom */}
-      <footer className="relative z-10 text-center mt-8">
-        <p className="text-xs" style={{ color: "var(--border)" }}>
-          © {new Date().getFullYear()} txusillo_
+      <footer className="relative z-10 flex justify-center mt-8">
+        <p
+          className="text-xs font-bold px-3 py-1 rounded-sm"
+          style={{ color: "#ffffff", background: "var(--green)" }}
+        >
+          © {new Date().getFullYear()} txusillo
         </p>
       </footer>
     </main>
