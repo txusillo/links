@@ -5,7 +5,7 @@ import { P5BackgroundClient } from "@/components/P5BackgroundClient";
 
 export default function Page() {
   return (
-    <main className="relative min-h-screen flex flex-col px-6 py-16">
+    <main className="relative min-h-screen flex flex-col px-6 py-12 sm:py-16">
       <P5BackgroundClient />
 
       <div className="relative z-10 flex flex-col items-center gap-8 w-full max-w-sm mx-auto flex-1 justify-center">

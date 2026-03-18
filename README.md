@@ -13,15 +13,6 @@ Built with Next.js, TypeScript, Tailwind CSS v4, and a p5.js animated background
 - **Font:** JetBrains Mono
 - **Analytics:** Vercel Analytics
 
-## Getting started
-
-```bash
-npm install
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000).
-
 ## Adding links
 
 Edit [`data/links.ts`](data/links.ts). Each entry:
@@ -34,3 +25,18 @@ Edit [`data/links.ts`](data/links.ts). Each entry:
   sublabel?: string; // handle or secondary info
 }
 ```
+
+## Getting started
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+## License
+
+This project is released under [CC0 1.0 Universal](LICENSE) (Public Domain). You are free to use, copy, modify, and distribute this work for any purpose without asking permission or giving credit.
+
+

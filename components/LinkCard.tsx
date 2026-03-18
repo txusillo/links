@@ -47,7 +47,7 @@ export function LinkCard({ link }: LinkCardProps) {
 
       {Icon && <Icon size={16} strokeWidth={1.5} />}
 
-      <span className="flex-1">
+      <span className="flex-1 min-w-0 truncate">
         {label}
         {sublabel && (
           <span className="ml-2 text-xs" style={{ color: "var(--muted)" }}>
