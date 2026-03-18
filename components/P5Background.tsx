@@ -38,7 +38,7 @@ export default function P5Background() {
               x: p.random(p.width),
               speed: p.random(0.05, 0.25),
               alpha: 0,
-              targetAlpha: p.random(8, 22),
+              targetAlpha: p.random(30, 60),
             });
           }
         };
@@ -51,11 +51,11 @@ export default function P5Background() {
           const t = p.frameCount * 0.012;
 
           p.noStroke();
-          p.fill(42, 42, 42);
+          p.fill(70, 70, 70);
           for (let row = 0; row < ROWS; row++) {
             for (let col = 0; col < COLS; col++) {
               const phase = phases[row][col];
-              const pulse = p.map(p.sin(t + phase), -1, 1, 0.8, 2.4);
+              const pulse = p.map(p.sin(t + phase), -1, 1, 1.0, 3.0);
               const x = cellW * col + cellW / 2;
               const y = cellH * row + cellH / 2;
               p.ellipse(x, y, pulse, pulse);
@@ -66,7 +66,7 @@ export default function P5Background() {
             line.x += line.speed;
             if (line.x > p.width) {
               line.x = 0;
-              line.targetAlpha = p.random(8, 22);
+              line.targetAlpha = p.random(30, 60);
             }
             line.alpha += (line.targetAlpha - line.alpha) * 0.02;
 
