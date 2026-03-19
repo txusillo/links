@@ -24,19 +24,19 @@ export const links: Link[] = [
     label: "instagram",
     url: "https://www.instagram.com/txusillo",
     icon: "instagram",
-    sublabel: "@txusillo",
+    sublabel: "",
   },
   {
     label: "github",
     url: "https://github.com/txusillo",
     icon: "github",
-    sublabel: "@txusillo",
+    sublabel: "",
   },
   {
     label: "youtube",
     url: "https://www.youtube.com/@txusillo9922",
     icon: "youtube",
-    sublabel: "@txusillo9922",
+    sublabel: "",
   },
   {
     label: "linkedin",
